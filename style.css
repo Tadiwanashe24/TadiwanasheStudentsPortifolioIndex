@@ -1,0 +1,97 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+header, footer {
+  background: #333;
+  color: white;
+  text-align: center;
+  padding: 10px;
+}
+nav ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  background: #444;
+  display: flex;
+}
+nav ul li {
+  position: relative;
+}
+nav ul li a {
+  color: white;
+  padding: 10px 15px;
+  display: block;
+  text-decoration: none;
+}
+nav ul li:hover {
+  background: #666;
+}
+nav ul .dropdown {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background: #555;
+}
+nav ul li:hover .dropdown {
+  display: block;
+}
+.container {
+  padding: 20px;
+}
+.login-form, .home-content {
+  max-width: 600px;
+  margin: auto;
+}
+.login-form input {
+  display: block;
+  width: 100%;
+  margin: 10px 0;
+  padding: 8px;
+}
+
+}
+.active {
+  display: block;
+}
+.datetime {
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+
+.slideshow-container {
+  position: relative;
+  max-width: 800px;
+  margin: 30px auto;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.slide {
+  display: none;
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.slide.active {
+  display: block;
+}
+
+.slide {
+  width: 100%;
+  max-height: 500px;
+  object-fit: cover;
+  image-rendering: auto;
+  border-radius: 8px;
+}
+
+.video-container {
+  display: flex;
+  justify-content: center;
+  margin: 30px 0;
+}

@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Student Portfolio Website" />
+  <title>Login - Portfolio</title>
+  <link rel="icon" href="favicon.ico" />
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header><h1>Welcome to My Portfolio</h1></header>
+  <div class="container login-form">
+    <h2>Login</h2>
+    <form onsubmit="return validateLogin()">
+      <input type="text" id="username" placeholder="Username" required />
+      <input type="password" id="password" placeholder="Password" required />
+      <label><input type="checkbox" /> Remember Me</label>
+      <button type="submit">Login</button>
+    </form>
+  </div>
+  <footer><p>&copy; 2025 Student Portfolio</p></footer>
+</body>
+</html>
